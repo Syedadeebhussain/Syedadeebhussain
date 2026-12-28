@@ -273,7 +273,7 @@ const syed = {
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+<!-- ## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -283,7 +283,7 @@ const syed = {
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/syedadeebhussain/syedadeebhussain/output/github-contribution-grid-snake.svg">
 </picture>
 
-</div>
+</div> -->
 
 ---
 
