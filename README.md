@@ -4,7 +4,7 @@
 
 ### 💻 Full-Stack Developer • 🤖 AI Enthusiast • 🧩 Problem Solver
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=940%2B+Problems+Solved+on+LeetCode;3%E2%98%85+Silver+Badge+in+SQL;MERN+Stack+%7C+DSA+%7C+Machine+Learning;Ex-Trainee+%40+Intel%C2%AE+Unnati+Program;Always+Learning%2C+Always+Shipping" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=1021%2B+Problems+Solved+on+LeetCode;3%E2%98%85+Silver+Badge+in+SQL;MERN+Stack+%7C+DSA+%7C+Machine+Learning;Ex-Trainee+%40+Intel%C2%AE+Unnati+Program;Always+Learning%2C+Always+Shipping" alt="Typing Animation" />
 
 </div>
 
